@@ -1,0 +1,77 @@
+[
+  {
+    "id": "tt_photo",
+    "platform": "tiktok",
+    "placement": "photo",
+    "version": "v1",
+    "kind": "image",
+    "width": 1080,
+    "height": 1920,
+    "extension": "jpg"
+  },
+  {
+    "id": "ig_carousel",
+    "platform": "instagram",
+    "placement": "carousel",
+    "version": "v1",
+    "kind": "image",
+    "width": 1080,
+    "height": 1350,
+    "extension": "jpg"
+  },
+  {
+    "id": "fb_feed",
+    "platform": "facebook",
+    "placement": "feed",
+    "version": "v1",
+    "kind": "image",
+    "width": 1080,
+    "height": 1080,
+    "extension": "jpg"
+  },
+  {
+    "id": "tt_video",
+    "platform": "tiktok",
+    "placement": "video",
+    "version": "v1",
+    "kind": "video",
+    "width": 1080,
+    "height": 1920,
+    "extension": "mp4",
+    "duration_sec": 15,
+    "fps": 30,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "sample_rate": 48000
+  },
+  {
+    "id": "ig_reels",
+    "platform": "instagram",
+    "placement": "reels",
+    "version": "v1",
+    "kind": "video",
+    "width": 1080,
+    "height": 1920,
+    "extension": "mp4",
+    "duration_sec": 15,
+    "fps": 30,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "sample_rate": 48000
+  },
+  {
+    "id": "fb_reels",
+    "platform": "facebook",
+    "placement": "reels",
+    "version": "v1",
+    "kind": "video",
+    "width": 1080,
+    "height": 1920,
+    "extension": "mp4",
+    "duration_sec": 15,
+    "fps": 30,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "sample_rate": 48000
+  }
+]

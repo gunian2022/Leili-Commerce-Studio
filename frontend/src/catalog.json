@@ -1,0 +1,370 @@
+[
+  {
+    "id": "home",
+    "path": "/home",
+    "title": "首页",
+    "group": "工作空间",
+    "icon": "House",
+    "description": "检索工具与收藏入口"
+  },
+  {
+    "id": "activity",
+    "path": "/activity",
+    "title": "活动",
+    "group": "工作空间",
+    "icon": "Gift",
+    "description": "制作邀请卡，分享工作台"
+  },
+  {
+    "id": "studio",
+    "path": "/create/product-image-set",
+    "title": "电商套图",
+    "group": "图片",
+    "icon": "ShoppingBag",
+    "description": "商品主图、场景和 A+ 详情"
+  },
+  {
+    "id": "goods-image",
+    "path": "/create/goods-image",
+    "title": "图片创作",
+    "group": "图片",
+    "icon": "ImagePlus",
+    "description": "从创意描述或图片开始创作"
+  },
+  {
+    "id": "clothing-image-set",
+    "path": "/create/clothing-image-set",
+    "title": "服装套图",
+    "group": "图片",
+    "icon": "Shirt",
+    "description": "模特、场景、种草与尺码"
+  },
+  {
+    "id": "product-scene-swap",
+    "path": "/create/product-scene-swap",
+    "title": "爆款复刻",
+    "group": "图片",
+    "icon": "CopyPlus",
+    "description": "参考构图，保留自己的商品"
+  },
+  {
+    "id": "marketing-poster",
+    "path": "/create/marketing-poster",
+    "title": "营销海报",
+    "group": "图片",
+    "icon": "Megaphone",
+    "description": "商品、价格与限时推广"
+  },
+  {
+    "id": "product-retouching",
+    "path": "/create/product-retouching",
+    "title": "商品精修",
+    "group": "图片",
+    "icon": "SlidersHorizontal",
+    "description": "调整曝光、色彩和清晰度"
+  },
+  {
+    "id": "ai-eraser",
+    "path": "/create/ai-eraser",
+    "title": "局部消除",
+    "group": "图片",
+    "icon": "Eraser",
+    "description": "涂抹并修复多余物体"
+  },
+  {
+    "id": "image-translation",
+    "path": "/create/image-translation",
+    "title": "图片翻译",
+    "group": "图片",
+    "icon": "Languages",
+    "description": "重绘图片中的多语言文案"
+  },
+  {
+    "id": "video-creation",
+    "path": "/create/video-creation",
+    "title": "视频创作",
+    "group": "视频",
+    "icon": "Video",
+    "description": "素材、脚本与配乐制作"
+  },
+  {
+    "id": "product-video-pro",
+    "path": "/create/product-video-pro",
+    "title": "万象汇影",
+    "group": "视频",
+    "icon": "Clapperboard",
+    "description": "编排多镜头商品展示"
+  },
+  {
+    "id": "video-replica",
+    "path": "/create/video-replica",
+    "title": "视频复刻",
+    "group": "视频",
+    "icon": "Repeat2",
+    "description": "参考样片节奏重新剪辑"
+  },
+  {
+    "id": "video-editing",
+    "path": "/create/video-editing",
+    "title": "视频编辑",
+    "group": "视频",
+    "icon": "Scissors",
+    "description": "剪裁、画幅与视频增强"
+  },
+  {
+    "id": "video-merge",
+    "path": "/create/video-merge",
+    "title": "视频拼接",
+    "group": "视频",
+    "icon": "Film",
+    "description": "排序、调整比例与合片"
+  },
+  {
+    "id": "batch-image-translation",
+    "path": "/create/batch-image-translation",
+    "title": "批量图片翻译",
+    "group": "批量生图",
+    "icon": "Files",
+    "description": "多张素材、多个目标语种"
+  },
+  {
+    "id": "batch-image-cutout",
+    "path": "/create/batch-image-cutout",
+    "title": "批量抠图",
+    "group": "批量生图",
+    "icon": "ScanLine",
+    "description": "移除背景或统一底色"
+  },
+  {
+    "id": "batches",
+    "path": "/batches",
+    "title": "批量生产",
+    "group": "批量生图",
+    "icon": "Layers3",
+    "description": "SKU 导入与多平台交付"
+  },
+  {
+    "id": "dispatch",
+    "path": "/dispatch",
+    "title": "生产调度",
+    "group": "批量生图",
+    "icon": "Activity",
+    "description": "并发、模型切换、重试与预算"
+  },
+  {
+    "id": "assets",
+    "path": "/resources",
+    "title": "资源池",
+    "group": "工作空间",
+    "icon": "Images",
+    "description": "素材管理与资源 ID"
+  },
+  {
+    "id": "history",
+    "path": "/my-creations",
+    "title": "创作记录",
+    "group": "工作空间",
+    "icon": "History",
+    "description": "套图、图片、视频与批次"
+  },
+  {
+    "id": "models",
+    "path": "/models",
+    "title": "模型配置",
+    "group": "工作空间",
+    "icon": "Settings2",
+    "description": "管理 AI 模型与 API"
+  },
+  {
+    "id": "agent",
+    "path": "/agent",
+    "title": "磊励 Agent",
+    "group": "智能助手",
+    "icon": "Bot",
+    "description": "通过对话组织创作需求"
+  },
+  {
+    "id": "selling",
+    "path": "/tool/operation/pgpfc",
+    "title": "卖点优化",
+    "group": "智能文案",
+    "icon": "Sparkles",
+    "description": "整理关键词与商品卖点"
+  },
+  {
+    "id": "copy",
+    "path": "/smart-copy/ai-wenan",
+    "title": "智能文案",
+    "group": "智能文案",
+    "icon": "PenLine",
+    "description": "多平台标题与商品描述"
+  },
+  {
+    "id": "chat",
+    "path": "/tool/operation/m7xker",
+    "title": "磊励对话",
+    "group": "智能文案",
+    "icon": "MessagesSquare",
+    "description": "多轮对话与提示词"
+  },
+  {
+    "id": "listing",
+    "path": "/tool/operation/k29vu1",
+    "title": "Listing 诊断",
+    "group": "智能文案",
+    "icon": "ListChecks",
+    "description": "标题、关键词和可读性"
+  },
+  {
+    "id": "translate",
+    "path": "/tool/operation/26k1l9",
+    "title": "AI 翻译",
+    "group": "智能文案",
+    "icon": "Languages",
+    "description": "编辑和复制目标语言译文"
+  },
+  {
+    "id": "batch-copy",
+    "path": "/smart-copy/batch-copy",
+    "title": "批量生成文案",
+    "group": "智能文案",
+    "icon": "Files",
+    "description": "表格批量处理与导出"
+  },
+  {
+    "id": "trademark",
+    "path": "/tool/analysis/qbocy7",
+    "title": "文字商标",
+    "group": "智能风控",
+    "icon": "ScanText",
+    "description": "核对标题和描述中的词汇"
+  },
+  {
+    "id": "image-mark",
+    "path": "/tool/analysis/bmikh5",
+    "title": "图片商标",
+    "group": "智能风控",
+    "icon": "ScanSearch",
+    "description": "图像文字与标志线索"
+  },
+  {
+    "id": "batch-risk",
+    "path": "/ai-risk-control/batch-compliance",
+    "title": "批量商标",
+    "group": "智能风控",
+    "icon": "ListFilter",
+    "description": "批量初筛和记录"
+  },
+  {
+    "id": "patent",
+    "path": "/ai-risk-control/design-patent-check",
+    "title": "外观专利",
+    "group": "智能风控",
+    "icon": "Box",
+    "description": "对照外观与留存线索"
+  },
+  {
+    "id": "copyright",
+    "path": "/ai-risk-control/copyright-check",
+    "title": "版权检测",
+    "group": "智能风控",
+    "icon": "Copyright",
+    "description": "对照自有版权参考图片"
+  },
+  {
+    "id": "zones",
+    "path": "/tool/base/efficiency/myfgk9",
+    "title": "全球时区",
+    "group": "运营提效",
+    "icon": "Globe2",
+    "description": "各地实时时钟与时间换算"
+  },
+  {
+    "id": "countries",
+    "path": "/tool/base/efficiency/91kd81",
+    "title": "国家语言代码",
+    "group": "运营提效",
+    "icon": "Languages",
+    "description": "国家、站点与语种查询"
+  },
+  {
+    "id": "casing",
+    "path": "/tool/base/matrix/qn4jnb",
+    "title": "大小写转换",
+    "group": "运营提效",
+    "icon": "CaseSensitive",
+    "description": "英文大小写与首字母"
+  },
+  {
+    "id": "words",
+    "path": "/tool/base/matrix/4pg0df",
+    "title": "词频分析",
+    "group": "运营提效",
+    "icon": "ChartColumn",
+    "description": "词频与文本指标"
+  },
+  {
+    "id": "rates",
+    "path": "/tool/base/matrix/bmqavp",
+    "title": "汇率快算",
+    "group": "运营提效",
+    "icon": "Coins",
+    "description": "参考汇率与手动换算"
+  },
+  {
+    "id": "package",
+    "path": "/tool/base/matrix/eyqql0",
+    "title": "组合尺寸预估",
+    "group": "运营提效",
+    "icon": "Boxes",
+    "description": "装箱尺寸、重量与利润"
+  },
+  {
+    "id": "naming",
+    "path": "/tool/base/matrix/l799s2",
+    "title": "商标生成器",
+    "group": "运营提效",
+    "icon": "Tag",
+    "description": "自定义长度与词形"
+  },
+  {
+    "id": "monitor",
+    "path": "/competitor-monitor",
+    "title": "竞品监控",
+    "group": "运营提效",
+    "icon": "Activity",
+    "description": "跟踪自有样本价格和排名"
+  },
+  {
+    "id": "similar",
+    "path": "/tool/base/product-research/80vrw0",
+    "title": "找相似产品",
+    "group": "运营提效",
+    "icon": "ScanSearch",
+    "description": "在竞品库检索 ASIN、标题或图片"
+  },
+  {
+    "id": "announcements",
+    "path": "/announcements",
+    "title": "更新公告",
+    "group": "工作空间",
+    "icon": "Bell",
+    "description": "工作台版本和使用说明"
+  },
+  {
+    "id": "terms",
+    "path": "/terms-user",
+    "title": "使用说明",
+    "group": "工作空间",
+    "icon": "BookOpen",
+    "description": "素材授权、费用与责任"
+  },
+  {
+    "id": "privacy",
+    "path": "/terms-privacy",
+    "title": "隐私说明",
+    "group": "工作空间",
+    "icon": "ShieldCheck",
+    "description": "数据存储和外发范围"
+  }
+]

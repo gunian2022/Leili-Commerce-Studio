@@ -1,0 +1,364 @@
+.dispatch {
+  --dispatch-gap: clamp(14px, 1.45vw, 22px);
+  --dispatch-pad: clamp(16px, 1.75vw, 25px);
+  padding: clamp(16px, 2.5vw, 38px) clamp(16px, 3.3vw, 72px) 48px;
+  background: var(--soft);
+  color: var(--ink);
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+  scroll-padding-bottom: 130px;
+}
+.dispatchBody {
+  max-width: 1220px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--dispatch-gap);
+}
+.dispatch .libTitle {
+  margin-bottom: 3px;
+}
+.dispatchGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.28fr) minmax(320px, 1fr);
+  gap: var(--dispatch-gap);
+}
+.dispatchSettings {
+  padding: 0;
+  margin: 0;
+  border: none;
+  min-width: 0;
+  grid-template-columns: minmax(335px, 0.78fr) minmax(0, 1.22fr);
+}
+.dispatchCard,
+.dispatchSave {
+  min-width: 0;
+  background: white;
+  padding: var(--dispatch-pad);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  font-size: 13px;
+}
+.dispatchCard {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.dispatchCard h2 {
+  font-size: 16px;
+}
+.dispatchCard h2 svg {
+  color: var(--deep);
+}
+.dispatchCard p {
+  color: var(--muted);
+  line-height: 1.7;
+}
+.dispatchCard label {
+  min-width: 0;
+  font-weight: 500;
+}
+.dispatchCard label > small {
+  text-align: left;
+}
+.dispatchCard select {
+  text-overflow: ellipsis;
+}
+.dispatchCard select:disabled {
+  cursor: not-allowed;
+  background: var(--soft);
+}
+.dispatch .dispatchCard :is(input, select):focus-visible {
+  outline: 2px solid var(--deep);
+  outline-offset: 1px;
+}
+.dispatchError,
+.dispatchEvent :is(.blocked, .rejected, .uncertain) {
+  color: #ad321c;
+}
+.dispatchCard [aria-invalid='true'] {
+  border-color: #ad321c;
+}
+.dispatchCard .dispatchDivider {
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+  margin-top: 4px;
+}
+.dispatchFields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.dispatchStats,
+.dispatchBudget {
+  justify-content: space-between;
+}
+.dispatchStats dl {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin: 0;
+}
+.dispatchStats dt,
+.dispatchTotals {
+  color: var(--muted);
+}
+.dispatchStats dd,
+.dispatchBudget strong {
+  margin: 0;
+  font-weight: 600;
+  font-size: clamp(22px, 2.25vw, 34px);
+  letter-spacing: -0.5px;
+}
+.dispatchStats dd span {
+  font-size: 16px;
+  color: var(--muted);
+}
+.dispatchTotals {
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
+.dispatchTotals b {
+  color: var(--ink);
+  margin-left: 3px;
+}
+.dispatchBudget {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: white;
+}
+.dispatchBudget h2 svg {
+  color: #ff9867;
+}
+.dispatchBudget :is(small, span) {
+  color: #d6d7dd;
+}
+.dispatchBudget progress {
+  width: 100%;
+  height: 6px;
+  appearance: none;
+  border: 0;
+  background: #47484f;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.dispatchBudget progress::-webkit-progress-bar {
+  background: #47484f;
+}
+.dispatchBudget progress::-webkit-progress-value {
+  background: var(--accent);
+}
+.dispatchBudget progress::-moz-progress-bar {
+  background: var(--accent);
+}
+.dispatchWarning,
+.dispatchConsent {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 12px 14px;
+  border-radius: 9px;
+  background: var(--tint);
+  color: #8b3614;
+  line-height: 1.65;
+}
+.dispatchWarning svg,
+.dispatchConsent input[type='checkbox'] {
+  margin-top: 3px;
+}
+.dispatchConsent {
+  cursor: pointer;
+}
+.dispatchEmpty {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+  padding: 35px 14px;
+  background: var(--soft);
+  border-radius: 11px;
+}
+.dispatchEmpty svg.lucide:not(.btn svg) {
+  width: 32px;
+  height: 32px;
+  color: var(--muted);
+}
+.dispatchAdd .btn {
+  flex: none;
+}
+.dispatchRule {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 10px;
+  padding-top: 15px;
+  border-top: 1px solid var(--line);
+}
+.dispatchRuleHead {
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(0, 1fr) 134px auto;
+  gap: 12px;
+}
+.dispatchRuleHead h3 {
+  margin-bottom: 4px;
+  gap: 6px;
+}
+.dispatchRuleHead h3 svg {
+  color: var(--deep);
+}
+.dispatchRuleHead .icon:hover,
+.dispatchFallback .icon:last-child:hover {
+  color: var(--deep);
+  background: var(--tint);
+}
+.dispatchFallback {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--soft);
+  border-radius: 9px;
+  padding: 10px 12px;
+}
+.dispatchFallback .row {
+  gap: 4px;
+}
+.dispatchRule .dispatchPicker {
+  color: var(--deep);
+}
+.dispatchSave.pendingChanges {
+  position: sticky;
+  bottom: 0;
+}
+.dispatchSave {
+  padding-block: 13px;
+  margin-top: var(--dispatch-gap);
+  box-shadow: 0 -4px 20px #11121806;
+}
+.dispatchSave > span {
+  flex: 1;
+  min-width: 135px;
+}
+.dispatchEvents button {
+  min-height: 34px;
+  padding: 0 12px;
+  border-radius: 7px;
+  color: var(--muted);
+}
+.dispatchEvents button:hover {
+  background: var(--soft);
+}
+.dispatchEvents [aria-pressed='true'] {
+  color: var(--deep);
+  font-weight: 600;
+  background: var(--tint);
+}
+.dispatchEvent {
+  display: grid;
+  grid-template-columns: 75px minmax(0, 1.35fr) 90px minmax(0, 1fr) minmax(110px, auto);
+  align-items: center;
+  padding: 13px 0;
+  gap: 15px;
+  border-top: 1px solid var(--line);
+}
+.dispatchEvent:last-child {
+  padding-bottom: 0;
+}
+.dispatchEvent time {
+  color: var(--muted);
+}
+.dispatchEvent span {
+  text-align: right;
+}
+.dispatchEvent .success {
+  color: #156044;
+}
+@media (max-width: 900px) {
+  .dispatchGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .dispatchEvent {
+    grid-template-columns: 65px minmax(0, 1.25fr) 74px minmax(0, 1fr) 104px;
+    gap: 10px;
+  }
+}
+@media (max-width: 640px) {
+  .dispatch {
+    padding-inline: 12px;
+  }
+  .dispatch .btn,
+  .dispatch .textAction,
+  .dispatchEvents button,
+  .dispatchCard select,
+  .dispatchCard input:not([type='checkbox']) {
+    min-height: 44px;
+  }
+  .dispatch .icon {
+    width: 44px;
+    height: 44px;
+  }
+  .dispatchFields,
+  .dispatchStats dl {
+    gap: 8px;
+  }
+  .dispatchStats dl {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .dispatchRuleHead {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 8px;
+  }
+  .dispatchRuleHead label {
+    grid-area: 2 / 1 / 3 / 3;
+  }
+  .dispatchFallback {
+    flex-wrap: wrap;
+  }
+  .dispatchFallback .row {
+    gap: 8px;
+    margin-left: auto;
+  }
+  .dispatchSave {
+    padding: 10px 12px;
+  }
+  .dispatchSave > span {
+    min-width: 100%;
+  }
+  .dispatchSave .bar {
+    width: 100%;
+  }
+  .dispatchSave .btn {
+    flex: 1;
+    padding-inline: 8px;
+  }
+  .dispatchEvent {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: start;
+  }
+  .dispatchEvent > :nth-child(2) {
+    grid-area: 2 / 1 / 3 / 3;
+  }
+  .dispatchEvent > :nth-child(3) {
+    text-align: right;
+  }
+}
+@media (max-width: 375px) {
+  .dispatchFields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .dispatchAdd {
+    flex-wrap: wrap;
+  }
+  .dispatchAdd .btn {
+    width: 100%;
+  }
+}
+@media (max-height: 500px) {
+  .dispatchSave.pendingChanges {
+    position: static;
+  }
+}

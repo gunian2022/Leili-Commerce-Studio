@@ -1,0 +1,573 @@
+.batchPage {
+  padding: 28px clamp(18px, 4vw, 78px) 64px;
+  background: #f5f5f6;
+  color: var(--ink);
+}
+.batchShell {
+  max-width: 1340px;
+  margin: auto;
+}
+.batchHeading,
+.batchTitle,
+.batchLinks,
+.productionTotal,
+.confirmRow,
+.batchRecord,
+.quantityBox,
+.skuRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.batchHeading {
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+.batchHeading p,
+.importZone p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 5px;
+}
+.batchHeading .segments button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  justify-content: center;
+  white-space: nowrap;
+}
+.batchHeading .segments {
+  width: auto;
+}
+.batchColumns {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: minmax(0, 1.75fr) minmax(335px, 1fr);
+  align-items: start;
+}
+.batchLeft {
+  display: grid;
+  gap: 18px;
+  min-width: 0;
+}
+.batchCard {
+  padding: 22px 24px;
+  min-width: 0;
+  border: 1px solid var(--line);
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 2px 6px #13152503;
+}
+.batchTitle {
+  margin-bottom: 17px;
+  gap: 10px;
+}
+.batchTitle > span {
+  display: grid;
+  place-items: center;
+  background: #fff0e8;
+  color: #af431b;
+  border-radius: 7px;
+  width: 29px;
+  height: 27px;
+  font-size: 12px;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+.batchTitle h2,
+.batchDetail h2 {
+  font-size: 17px;
+  overflow-wrap: anywhere;
+}
+.batchTitle .textAction:last-child {
+  margin-left: auto;
+}
+.importZone {
+  padding: 22px 12px 20px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  border: 1px dashed #ccd0d6;
+  border-radius: 12px;
+  background: #fafafa;
+}
+.importZone .sheetIcon,
+.batchIcon {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  background: #fff0e7;
+  color: #dc5117;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+.sheetIcon svg.lucide {
+  width: 24px;
+  height: 24px;
+}
+.importZone h3 {
+  font-size: 15px;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+.importZone p {
+  font-size: 12px;
+}
+.importActions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+.batchLinks {
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+.batchLinks button:first-child,
+.productionOptions .textAction {
+  color: var(--deep);
+}
+.batchInfo {
+  margin-top: 12px;
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.8;
+}
+.batchInfo summary {
+  cursor: pointer;
+  width: fit-content;
+}
+.batchInfo p {
+  margin-top: 6px;
+}
+.skuReport {
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  margin-top: 15px;
+}
+.skuRow {
+  margin-top: 11px;
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+  min-width: 0;
+  font-size: 13px;
+}
+.skuRow img {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+}
+.skuRow span {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.skuRow span:last-child {
+  text-align: right;
+  color: var(--muted);
+  font-size: 12px;
+}
+.skuRow small,
+.batchRecord small,
+.deliveryGrid small,
+.platformRow small {
+  display: block;
+}
+.batchWarning {
+  color: #933617;
+  background: #fff3e9;
+  border-radius: 9px;
+  line-height: 1.6;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+  padding: 12px;
+  margin: 12px 0;
+  max-height: 180px;
+  overflow: auto;
+}
+.batchWarning svg {
+  vertical-align: middle;
+}
+.platformRow {
+  display: grid;
+  grid-template-columns: minmax(105px, 0.85fr) 1fr 1fr;
+  gap: 10px;
+  align-items: center;
+}
+.platformRow b,
+.platformRow label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+}
+.platformRow label,
+.quantityBox {
+  border: 1px solid #e2e3e6;
+  border-radius: 9px;
+  padding: 10px 12px;
+}
+.platformRow label {
+  cursor: pointer;
+}
+.platformRow label.picked,
+.quantityBox.picked {
+  background: #fff9f5;
+  border-color: #ffb994;
+}
+.platformRows {
+  display: grid;
+  gap: 10px;
+}
+.platformMark {
+  background: #161618;
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  color: white;
+  border-radius: 7px;
+  font-weight: 800;
+  font-size: 16px;
+}
+.platformMark.instagram {
+  background: linear-gradient(45deg, #ee7136, #d6397c, #664ba7);
+}
+.platformMark.facebook {
+  background: #256bdc;
+}
+.batchPage .micro {
+  line-height: 1.7;
+  margin: 10px 0 0;
+}
+.productionOptions {
+  position: sticky;
+  top: 0;
+  font-size: 13px;
+}
+.productionOptions > label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+.productionOptions > label input {
+  font-weight: 400;
+}
+.productionOptions > select {
+  margin-top: 5px;
+  max-width: 100%;
+}
+.batchGroup {
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  margin-top: 15px;
+}
+.quantityList {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+  margin-top: 8px;
+}
+.quantityBox {
+  justify-content: space-between;
+  padding: 5px 7px;
+  gap: 1px;
+}
+.quantityBox button.kindToggle {
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+  white-space: nowrap;
+  flex: 1;
+  gap: 3px;
+  height: 28px;
+}
+.quantityBox .kindToggle svg.lucide {
+  width: 12px;
+  color: #d34c14;
+}
+.quantityBox .step {
+  gap: 2px;
+  min-width: 63px;
+  justify-content: space-between;
+}
+.quantityBox .step button {
+  width: 22px;
+  height: 26px;
+}
+.batchGroup .sound {
+  margin-top: 12px;
+  cursor: pointer;
+}
+.productionTotal {
+  margin: 18px 0 13px;
+  background: #f6f6f7;
+  border-radius: 9px;
+  padding: 14px 6px;
+  gap: 0;
+}
+.productionTotal > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex: 1;
+  font-size: 12px;
+}
+.productionTotal b {
+  font-size: 19px;
+}
+.productionTotal > div + div {
+  border-left: 1px solid #dadbe0;
+}
+.productionOptions .generate {
+  width: 100%;
+  height: 43px;
+}
+.productionOptions .danger {
+  margin: 12px 0;
+  overflow-wrap: anywhere;
+}
+.confirmRow {
+  font-size: 13px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+.confirmRow span {
+  flex: 1;
+}
+.confirmRow b {
+  min-width: 55px;
+  text-align: right;
+}
+.batchRecord {
+  padding: 17px 4px;
+  width: 100%;
+  text-align: left;
+  border-top: 1px solid var(--line);
+  gap: 15px;
+}
+.batchRecord:hover {
+  background: #f9f9f9;
+}
+.batchRecord .batchIcon {
+  margin: 0;
+  flex: none;
+  background: #f3f3f4;
+  color: #414147;
+}
+.batchName {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.batchRecord small {
+  margin-top: 4px;
+}
+.batchStats {
+  flex: 0 1 230px;
+}
+.state.paused,
+.state.partial {
+  color: #945218;
+  background: #fff0d8;
+}
+.batchDetail .bar,
+.batchDetail .row {
+  flex-wrap: wrap;
+}
+.batchDetail .bar select {
+  width: auto;
+  max-width: 100%;
+  font-size: 13px;
+}
+.batchDetail progress {
+  border-radius: 10px;
+  border: 0;
+  width: 100%;
+  height: 7px;
+  margin: 13px 0 16px;
+  overflow: hidden;
+  accent-color: var(--accent);
+}
+.batchDetail progress::-webkit-progress-bar {
+  background: #ededee;
+}
+.batchDetail progress::-webkit-progress-value {
+  background: var(--accent);
+}
+.deliveryGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(192px, 1fr));
+  gap: 16px;
+  margin-top: 18px;
+}
+.deliveryGrid article {
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  overflow: hidden;
+  padding-bottom: 12px;
+}
+.deliveryGrid article .row,
+.deliveryGrid article small {
+  margin: 0 12px;
+  overflow-wrap: anywhere;
+}
+.deliveryGrid article .grow {
+  min-width: 0;
+}
+.deliveryGrid .filePreview {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1.12;
+  background: #f5f5f6;
+  display: grid;
+  place-items: center;
+  margin-bottom: 6px;
+}
+.filePreview img,
+.filePreview video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  position: absolute;
+  inset: 0;
+}
+.filePreview span {
+  position: absolute;
+  bottom: 8px;
+  left: 10px;
+  padding: 4px 8px;
+  color: white;
+  background: #18181bc4;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+}
+.productionRecords .zoom {
+  display: block;
+  margin: auto;
+  max-height: 62vh;
+  max-width: 100%;
+}
+.batchPagination {
+  justify-content: center;
+  margin-top: 18px;
+}
+@media (max-width: 1080px) {
+  .batchPage {
+    padding: 20px;
+  }
+  .batchCard {
+    padding: 17px;
+  }
+  .batchColumns {
+    gap: 14px;
+  }
+  .platformRow label {
+    padding: 8px;
+    gap: 6px;
+  }
+  .platformRow small {
+    font-size: 11px;
+  }
+}
+@media (max-width: 930px) {
+  .batchColumns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .productionOptions {
+    position: static;
+  }
+  .batchHeading {
+    flex-wrap: wrap;
+  }
+  .batchStats {
+    flex-basis: 145px;
+  }
+}
+@media (max-width: 580px) {
+  .batchPage {
+    padding: 15px 10px 45px;
+  }
+  .batchHeading {
+    margin: 0 4px 12px;
+  }
+  .batchHeading .segments {
+    width: 100%;
+  }
+  .batchCard {
+    padding: 14px;
+  }
+  .platformRow {
+    grid-template-columns: 1fr 1fr;
+  }
+  .platformRow b {
+    grid-column: 1/-1;
+  }
+  .batchTitle h2 {
+    font-size: 16px;
+  }
+  .batchLinks {
+    gap: 8px;
+  }
+  .batchLinks button {
+    font-size: 12px;
+  }
+  .importZone {
+    padding: 18px 8px;
+  }
+  .batchCard .btn {
+    padding: 0 9px;
+    font-size: 13px;
+  }
+  .batchRecord {
+    gap: 8px;
+  }
+  .batchRecord .batchIcon,
+  .batchRecord > svg {
+    display: none;
+  }
+  .batchStats {
+    flex-basis: 80px;
+    font-size: 11px;
+  }
+  .batchRecord small {
+    font-size: 11px;
+  }
+  .quantityBox {
+    flex-wrap: wrap;
+  }
+  .deliveryGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .deliveryGrid article small,
+  .deliveryGrid article .row {
+    margin: 0 7px;
+    font-size: 11px;
+  }
+  .batchStats,
+  .batchName {
+    font-size: 12px;
+  }
+  .batchDetail .bar {
+    gap: 8px;
+  }
+  .batchDetail .bar .grow {
+    display: none;
+  }
+  .batchDetail h2 {
+    font-size: 15px;
+  }
+}

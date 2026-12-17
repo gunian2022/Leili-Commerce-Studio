@@ -1,0 +1,3 @@
+sku,name,assets,targets,dimensions,facts
+CUP-001,随行杯,cup-front.v1|cup-side.v2,US/en-US|JP/ja-JP,7 cm × 20 cm,容量 450 mL 与同系列 300 mL 款对比
+BAG-002,收纳包,bag-front.v1|bag-open.v1,US/en-US|JP/ja-JP,20 cm × 12 cm × 6 cm,两层收纳 与同系列单层款对比
